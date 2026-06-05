@@ -1,0 +1,147 @@
+/* Table container settings */
+.table-container {
+    width: 1440px;
+    max-width: 100%;
+    min-height: auto;
+    background: #FFFFFF !important;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    box-sizing: border-box;
+    margin: 20px auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+    text-align: left;
+}
+
+.table-container h2.main-title {
+    color: #205cba !important; /* Blue header title */
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.table-container p.subtitle {
+    color: #555 !important;
+    margin-bottom: 2rem;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.table-container .data-source {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #444 !important;
+    font-size: 0.95rem;
+}
+
+/* Table Wrapper for rounded corners */
+.table-container .table-wrapper {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid #ffffff !important;
+    box-shadow: 0 0 0 1px #d1d5db;
+}
+
+/* Base table reset to prevent template overrides */
+.table-container table.nasa-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border: none !important;
+    margin: 0 !important;
+}
+
+/* Cells styling */
+.table-container table.nasa-table th, 
+.table-container table.nasa-table td {
+    padding: 16px 12px !important;
+    text-align: center !important;
+    border: 2px solid #ffffff !important; /* Thick white borders */
+    vertical-align: middle !important;
+}
+
+/* Header Styles */
+.table-container table.nasa-table thead th {
+    background-color: #1a56b8 !important; /* Darker blue header */
+    color: white !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* Data Cell Styles */
+.table-container table.nasa-table tbody td {
+    background-color: #e8ecf1 !important; /* Light grayish/white data cells */
+    color: #333 !important;
+    font-size: 0.9rem;
+}
+
+/* Classification Cell Styles (Terrestrial, Jovian, etc) */
+.table-container table.nasa-table tbody td.class-cell {
+    background-color: #b7c8dc !important; /* Darker light-blue */
+    font-weight: 600 !important;
+    color: #222 !important;
+}
+
+/* Highlight style for Pluto's gravity */
+.table-container .highlight-box {
+    border: 2px solid #e74c3c !important;
+    display: inline-block !important;
+    padding: 8px 12px !important;
+    margin: -8px -12px !important;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN & MEDIA QUERIES
+   ========================================================================== */
+
+/* --- 1. DESKTOP VIEW --- */
+@media (min-width: 1025px) {
+    .table-container {
+        width: 1440px;
+        max-width: 100%;
+        padding: 2.5rem;
+    }
+}
+
+/* --- 2. TABLET VIEW --- */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .table-container {
+        width: 95%;
+        padding: 2rem;
+    }
+    
+    .table-container .table-wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .table-container table.nasa-table {
+        min-width: 720px !important;
+    }
+}
+
+/* --- 3. MOBILE VIEW --- */
+@media (max-width: 767px) {
+    .table-container {
+        width: 100%;
+        padding: 1rem;
+        border-radius: 8px;
+    }
+    
+    .table-container .table-wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 8px;
+    }
+    
+    .table-container table.nasa-table {
+        min-width: 650px !important;
+    }
+    
+    .table-container table.nasa-table th, 
+    .table-container table.nasa-table td {
+        padding: 10px 8px !important;
+        font-size: 0.8rem !important;
+    }
+}
