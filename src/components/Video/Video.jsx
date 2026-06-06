@@ -1,4 +1,4 @@
-import React from 'react'
+// React import not required with the new JSX transform
 import solarVideo from '../../assets/solar-video.mp4'
 import './Video.css'
 
