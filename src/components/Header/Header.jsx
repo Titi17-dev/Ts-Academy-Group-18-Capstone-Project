@@ -1,10 +1,13 @@
 import './Header.css'
+import logo1 from '../../assets/logo1.png';
 
 function Header() {
   return (
-    <div>
-      <h1>Header Section</h1>
-    </div>
+   <header className="header">
+
+    <img className="logo" src={logo1} alt="logo"/>
+
+</header>
   )
 }
 

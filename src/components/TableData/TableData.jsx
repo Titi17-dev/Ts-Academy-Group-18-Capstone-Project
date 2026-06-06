@@ -20,7 +20,7 @@ const TableData = () => {
         </p>
       </div>
 
-      <div className="table-wrapper">
+      <div className="table-wrapper" id="table">
         <table>
           <thead>
             <tr>

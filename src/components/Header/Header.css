@@ -1,0 +1,46 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+.header {
+    background-color: #051540;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    width: 80px;
+    height: auto;
+    display: block;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    .header {
+        justify-content: center;
+        padding: 12px;
+    }
+
+    .logo {
+        width: 70px;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 390px) {
+
+    .header {
+        padding: 10px;
+    }
+
+    .logo {
+        width: 60px;
+    }
+}
