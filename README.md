@@ -1,3 +1,120 @@
+# Capstone Project — TS Academy Group 18
+
+A React web application built as a capstone project for the TS Academy Frontend Development course.
+
+## Table of Contents
+
+- [Live Demo](#live-demo)
+- [Project Summary](#project-summary)
+- [Team Members](#team-members)
+- [Components & Contributors](#components--contributors)
+- [Getting Started](#getting-started)
+- [Contributing](#contributing)
+- [Deployment](#deployment)
+
+---
+
+## Live Demo
+
+> Deployment Link: _Update this once deployed to Netlify/Vercel_
+
+---
+
+## Project Summary
+
+This application recreates a provided mockup as a fully working React web app. The project demonstrates HTML, CSS and JavaScript fundamentals, React component architecture, responsive design, and collaborative Git workflows — all skills covered throughout the TS Academy Frontend Development course.
+
+---
+
+## Team Members
+
+| # | Name | GitHub |
+|---|------|--------|
+| 1 | Emmanuel Odiong _(Team Lead)_ | https://github.com/EmmanuelOdiong |
+| 2 | Adigen Titilayo  _(Assistant Team Lead)_ | https://github.com/Titi17-dev |
+| 3 | Uwakmfonabasi Enang | https://github.com/Uwakmfonabasi |
+| 4 | Ariahu Chioma | https://github.com/Chioma |
+| 5 | Nyege Vincent | https://github.com/Saint-Vin |
+| 6 | Ozioma Chukwunanyorem | https://github.com/Ozioma |
+| 7 | Adeh Emmanuel | https://github.com/officialemmyoche |
+| 8 | Odion Wisdom | https://github.com/Wisdom |
+| 9 | Promisekings Edafe | https://github.com/Promisekings |
+| 10 | Chukwutem | https://github.com/Questor7|
+| 11 | Dennis | https://github.com/Dennis |
+| 2 | Isawhe Elomena | https://github.com/Diana02-de|
+---
+
+## Components & Contributors
+
+| Component | Description | Worked on by |
+|-----------|-------------|--------------|
+| `Header` | Hero section and navigation | Emmanuel Odiong, Uwakmfonabasi Enang |
+| `VideoSection` | Video display section | Adigen Titilayo, Ariahu Chioma |
+| `PictureSection` | Image and gallery section | Nyege Vincent |
+| `Table` | Data table section | Ozioma Chukwunanyorem |
+| `Form` | Contact form with validation | Adeh Emmanuel, Odion Wisdom |
+| `Footer` | About section and links | Promisekings Edafe |
+
+---
+
+## Prerequisites
+
+You must have the following installed:
+
+1. **Node.js** (v18+) and **npm**
+2. **Git**
+3. A **GitHub account** linked to your editor
+
+---
+
+## 💡 Getting Started
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/EmmanuelOdiong/TS-Academy-Group-18-Capstone-Project.git
+
+# 2. Navigate into the project folder
+cd TS-Academy-Group-18-Capstone-Project
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the development server
+npm run dev
+## 🤝 Contributing
+
+### Quick Reference - Git Commands (VS Code Terminal)
+
+**Check out your branch from main:**
+
+```bash
+git checkout main
+git pull origin main
+git checkout -b feat/your-branch-name
+```
+**Fetch latest from main and merge into your branch:**
+
+```bash
+git checkout main
+git pull origin main
+git checkout -b feat/your-branch-name
+```
+**Stage, commit, and push:**
+
+```bash
+git add .
+git commit -m "feat: describe what you did"
+git push origin feat/your-branch-name
+```
+### Pull Request Rules
+- Every push must have a PR created on GitHub
+- **Never accept a pull request by yourself
+- **Never push directly to main from your local machine**
+- After your PR is merged, checkout to main before starting new work - even for a fix
+
+---
+## Deployment
+The completed project must be deployed and publicly accessible before the deadline
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
