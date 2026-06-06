@@ -1,223 +1,126 @@
-import { useState, useEffect } from 'react'
-import './Contact.css'
+import { useState } from 'react';
+import './Contact.css';
 
-// Centralized endpoint configuration
-const ENDPOINT_URL = 'https://whitebricks.com/tsacademy.php'
-
-function Contact() {
+const Contact = () => {
   const [formData, setFormData] = useState({
-    name: '',
+    fullName: '',
     email: '',
     phone: '',
     message: '',
-  })
-  const [isSubmitting, setIsSubmitting] = useState(false)
-  const [submitMessage, setSubmitMessage] = useState(null)
-  const [submitError, setSubmitError] = useState(null)
-  const [isDelivered, setIsDelivered] = useState(false)
-
-  // Listen to the URL hash to toggle between the form and confirmation view
-  useEffect(() => {
-    const handleHashChange = () => {
-      setIsDelivered(window.location.hash === '#delivered')
-    }
-
-    handleHashChange()
-    window.addEventListener('hashchange', handleHashChange)
-
-    return () => {
-      window.removeEventListener('hashchange', handleHashChange)
-    }
-  }, [])
+  });
+  const [status, setStatus] = useState(null);
 
   const handleChange = (e) => {
-    const { name, value } = e.target
-    setFormData((prev) => ({
-      ...prev,
-      [name]: value,
-    }))
-    setSubmitMessage(null)
-    setSubmitError(null)
-  }
+    const { id, value } = e.target;
+    setFormData(prev => ({ ...prev, [id]: value }));
+  };
 
   const handleSubmit = async (e) => {
-    e.preventDefault()
+    e.preventDefault();
 
-    setIsSubmitting(true)
-    setSubmitMessage(null)
-    setSubmitError(null)
-
-    try {
-      const response = await fetch(ENDPOINT_URL, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/x-www-form-urlencoded',
-        },
-        body: new URLSearchParams(formData).toString(),
-      })
-
-      if (response.ok) {
-        // Set the success message before switching views
-        setSubmitMessage(`✓ Your message has been sent successfully.`)
-        
-        // Reset form inputs
-        setFormData({
-          name: '',
-          email: '',
-          phone: '',
-          message: '',
-        })
-        
-        // Trigger the hash change to display the confirmation view
-        window.location.hash = '#delivered'
-      } else {
-        const text = await response.text().catch(() => '')
-        const errText = text || response.statusText || 'Unknown error'
-        const msg = `Failed to submit to ${ENDPOINT_URL}: ${response.status} ${errText}`
-        console.error(msg)
-        setSubmitError(msg)
-      }
-    } catch (error) {
-      const msg = `Network error submitting to ${ENDPOINT_URL}: ${error?.message || error}`
-      console.error(msg)
-      setSubmitError(msg)
-    } finally {
-      setIsSubmitting(false)
+    const { fullName, email, phone, message } = formData;
+    if (!fullName || !email || !phone || !message) {
+      setStatus('error');
+      return;
     }
-  }
 
-  const handleBackToForm = () => {
-    window.location.hash = ''
-    setSubmitMessage(null)
-    setSubmitError(null)
-  }
+    setStatus('loading');
+    try {
+      const formBody = new FormData();
+      formBody.append('fullName', fullName);
+      formBody.append('email', email);
+      formBody.append('phone', phone);
+      formBody.append('message', message);
 
-  // --- SCREEN 1: SUCCESS / DELIVERED VIEW ---
-  if (isDelivered) {
-    return (
-      <div className="contact" id="contact">
-        <section className="main-section">
-          <div className="header-section">
-            <h3>Form Delivered</h3>
-            <p>
-              Thank you for reaching out! We will respond as soon as possible.
-            </p>
-          </div>
+      const res = await fetch('https://whitebricks.com/tsacademy.php', {
+        method: 'POST',
+        body: formBody,
+      });
 
-          {/* FIXED: The success banner is now displayed directly here on the success screen */}
-          {submitMessage && (
-            <div className="message success-message" aria-live="polite">
-              {submitMessage}
-            </div>
-          )}
+      if (!res.ok) throw new Error('Submission failed');
+      setStatus('success');
+      setFormData({ fullName: '', email: '', phone: '', message: '' });
+    } catch (err) {
+      // Log the error for debugging and set error status
+      console.error(err);
+      setStatus('error');
+    }
+  };
 
-          <button className="submit-button" type="button" onClick={handleBackToForm}>
-            Back to form
-          </button>
-        </section>
-      </div>
-    )
-  }
-
-  // --- SCREEN 2: INTAKE FORM VIEW ---
   return (
-    <div className="contact" id="contact">
-      <section className="main-section">
-        <div className="header-section">
-          <h3>Have Questions About Planetary Science?</h3>
-          <p>
-            Interested in learning more about space, astronomy, or how planetary
-            data is collected and analyzed? Reach out and we'll get back to you
-          </p>
-        </div>
+    <section className="contact-section" id="contact">
+      <div className="section-title">
+        <h2>Have Questions About Planetary Science?</h2>
+        <p>
+          Interested in learning more about space, astronomy, or how planetary data is
+          collected and analyzed? Reach out and we'll get back to you.
+        </p>
+      </div>
 
-        {submitError && (
-          <div className="message error-message" aria-live="assertive">
-            {submitError}
-          </div>
-        )}
-
-        <form onSubmit={handleSubmit} className="form-grid">
+      <form className="contact-form" method="post" onSubmit={handleSubmit} noValidate>
+        <div className="form-row">
           <div className="form-group">
-            <label htmlFor="name">
-              Full Name<span className="required">*</span>
-            </label>
+            <label htmlFor="fullName">Full Name*</label>
             <input
               type="text"
-              id="name"
-              name="name"
-              value={formData.name}
-              onChange={handleChange}
-              minLength="2"
-              maxLength="50"
+              id="fullName"
               placeholder="Full name"
-              required
+              value={formData.fullName}
+              onChange={handleChange}
             />
           </div>
-
           <div className="form-group">
-            <label htmlFor="email">
-              Email<span className="required">*</span>
-            </label>
+            <label htmlFor="email">Email*</label>
             <input
               type="email"
               id="email"
-              name="email"
+              placeholder="example@example.com"
               value={formData.email}
               onChange={handleChange}
-              maxLength="50"
-              placeholder="example@example.com"
-              required
             />
           </div>
+        </div>
 
+        <div className="form-row">
           <div className="form-group">
-            <label htmlFor="phone">
-              Phone number<span className="required">*</span>
-            </label>
+            <label htmlFor="phone">Phone Number*</label>
             <input
               type="tel"
               id="phone"
-              name="phone"
+              placeholder="Please enter a valid phone number..."
               value={formData.phone}
               onChange={handleChange}
-              maxLength="15"
-              pattern="[0-9xX+\-\s()]*"
-              placeholder="Enter a valid phone number"
-              required
             />
           </div>
-
           <div className="form-group">
-            <label htmlFor="message">
-              Message<span className="required">*</span>
-            </label>
+            <label htmlFor="message">Message*</label>
             <textarea
               id="message"
-              name="message"
+              rows={4}
+              placeholder="Enter your message"
+              maxLength={100}
               value={formData.message}
               onChange={handleChange}
-              minLength="10"
-              maxLength="100"
-              placeholder="Enter your message"
-              required
             />
-            <span className="char-count">
+            <span className="char-note">
               {formData.message.length}/100 characters
             </span>
           </div>
+        </div>
 
-          <button
-            type="submit"
-            className="submit-button"
-            disabled={isSubmitting}
-          >
-            {isSubmitting ? 'Submitting...' : 'Submit'}
-          </button>
-        </form>
-      </section>
-    </div>
-  )
-}
+        {status === 'success' && (
+          <p className="form-feedback success">Message sent! We'll be in touch soon.</p>
+        )}
+        {status === 'error' && (
+          <p className="form-feedback error">Please fill in all fields and try again.</p>
+        )}
 
-export default Contact
+        <button type="submit" className="btn-blue" disabled={status === 'loading'}>
+          {status === 'loading' ? 'Sending…' : 'Submit →'}
+        </button>
+      </form>
+    </section>
+  );
+};
+
+export default Contact;
