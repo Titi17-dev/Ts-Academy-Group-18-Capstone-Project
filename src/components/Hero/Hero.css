@@ -71,10 +71,14 @@ body {
     font-size: 0.95rem;
 }
 
-.btn1:hover,
-.btn2:hover {
+.btn1 {
     background-color: #164BAF;
+    border: none;
 }
+.btn2:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
 
 /* Image Section */
 .hero-img {
