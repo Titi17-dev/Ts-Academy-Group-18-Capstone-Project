@@ -50,7 +50,7 @@ This application recreates a provided mockup as a fully working React web app. T
 | Component | Description | Worked on by |
 |-----------|-------------|--------------|
 | `Header and Hero` | Header, Hero section and navigation | Emmanuel Odiong, Uwakmfonabasi Enang |
-| `VideoSection` | Video display section | Adigen Titilayo, Ariahu Chioma |
+| `VideoSection` | Video display section | Adigun Titilayo, Ariahu Chioma |
 | `PictureSection` | Image and gallery section | Nyege Vincent |
 | `Table` | Data table section | Ozioma Chukwunanyorem |
 | `Form` | Contact form with validation | Adeh Emmanuel, Odion Wisdom |
