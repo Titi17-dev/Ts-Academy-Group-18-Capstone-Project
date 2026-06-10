@@ -87,7 +87,7 @@ npm run dev
 
 ## 🤝 Contributing
 
-### Quick Reference - Git Commands (VS Code Terminal)
+### Git Commands (VS Code Terminal)
 
 **Check out your branch from main:**
 
