@@ -11,12 +11,13 @@ A React web application built as a capstone project for the TS Academy Frontend 
 - [Getting Started](#getting-started)
 - [Contributing](#contributing)
 - [Deployment](#deployment)
-
+- [Project Workflow](#-project-workflow)
+- [What We Learned](#-what-we-learned)
 ---
 
 ## Live Demo
 
-> Deployment Link: _Update this once deployed to Netlify/Vercel_
+> Deployment Link: https://ts-academy-group-18-capstone-projec.vercel.app
 
 ---
 
@@ -31,7 +32,7 @@ This application recreates a provided mockup as a fully working React web app. T
 | # | Name | GitHub |
 |---|------|--------|
 | 1 | Emmanuel Odiong _(Team Lead)_ | https://github.com/EmmanuelOdiong |
-| 2 | Adigen Titilayo  _(Assistant Team Lead)_ | https://github.com/Titi17-dev |
+| 2 | Adigun Titilayo  _(Assistant Team Lead)_ | https://github.com/Titi17-dev |
 | 3 | Uwakmfonabasi Enang | https://github.com/Uwakmfonabasi |
 | 4 | Ariahu Chioma | https://github.com/Chioma |
 | 5 | Nyege Vincent | https://github.com/Saint-Vin |
@@ -48,7 +49,7 @@ This application recreates a provided mockup as a fully working React web app. T
 
 | Component | Description | Worked on by |
 |-----------|-------------|--------------|
-| `Header` | Hero section and navigation | Emmanuel Odiong, Uwakmfonabasi Enang |
+| `Header and Hero` | Header, Hero section and navigation | Emmanuel Odiong, Uwakmfonabasi Enang |
 | `VideoSection` | Video display section | Adigen Titilayo, Ariahu Chioma |
 | `PictureSection` | Image and gallery section | Nyege Vincent |
 | `Table` | Data table section | Ozioma Chukwunanyorem |
@@ -71,7 +72,7 @@ You must have the following installed:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/EmmanuelOdiong/TS-Academy-Group-18-Capstone-Project.git
+git clone https://github.com/Titi17-dev/TS-Academy-Group-18-Capstone-Project.git
 
 # 2. Navigate into the project folder
 cd TS-Academy-Group-18-Capstone-Project
@@ -81,6 +82,9 @@ npm install
 
 # 4. Start the development server
 npm run dev
+
+---
+
 ## 🤝 Contributing
 
 ### Quick Reference - Git Commands (VS Code Terminal)
@@ -112,9 +116,43 @@ git push origin feat/your-branch-name
 - **Never push directly to main from your local machine**
 - After your PR is merged, checkout to main before starting new work - even for a fix
 
+
+
 ---
+## 📖 Project Workflow
+
+The GitHub repository was created by the Assistant Team Lead, Adigun Titilayo, and was then cloned by all group members to work on their respective sections before pushing back to the repository. Each pull request was reviewed and accepted by team members after careful inspection. Some sections required fixes after their pull requests were accepted — these included the Video Section, Header/Hero Section, Table Data, and the Contact Form. React was also set up in the repository before it was cloned and worked on by the team.
+
+### Team Lead & Assistant Team Lead Responsibilities
+
+**Emmanuel Odiong (Team Lead)**
+- Assigned tasks to all group members
+- Helped resolve code errors during daily progress check meetings
+
+**Adigun Titilayo (Assistant Team Lead)**
+- Created and set up the GitHub repository
+- Handled all project documentation
+- Assisted team members with errors
+- Deployed the project on Vercel
+
+---
+
+## 🎓 What We Learned
+
+- **Leadership** — The Team Lead and Assistant Team Lead developed leadership and coordination skills
+- **React & JSX** — All members learned how to build components using React and JSX
+- **Collaboration** — We learned how to work effectively as a team on a shared codebase
+- **Git & GitHub** — We learned how to use Git workflows, pull requests, and how to host a project
+
+---
+
 ## Deployment
-The completed project must be deployed and publicly accessible before the deadline
+The completed project must be deployed and publicly accessible before the extended deadline, June 13th,2026
+
+Live link: https://ts-academy-group-18-capstone-projec.vercel.app
+
+---
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
