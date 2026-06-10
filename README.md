@@ -36,7 +36,7 @@ This application recreates a provided mockup as a fully working React web app. T
 | 3 | Uwakmfonabasi Enang | https://github.com/Mena-T |
 | 4 | Ariahu Chioma | https://github.com/ariahuchioma |
 | 5 | Nyege Vincent | https://github.com/Saint-Vin |
-| 6 | Ozioma Chukwunanyorem | https://github.com/Ozioma |
+| 6 | Ozioma Chukwunanyorem | https://github.com/nwachukwuozioma65-cell |
 | 7 | Adeh Emmanuel | https://github.com/officialemmyoche |
 | 8 | Odion Wisdom | https://github.com/wisdomodion04-stack |
 | 9 | Promisekings Edafe | https://github.com/Techspirit1|
