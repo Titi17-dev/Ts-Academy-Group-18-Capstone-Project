@@ -39,7 +39,7 @@ This application recreates a provided mockup as a fully working React web app. T
 | 6 | Ozioma Chukwunanyorem | https://github.com/Ozioma |
 | 7 | Adeh Emmanuel | https://github.com/officialemmyoche |
 | 8 | Odion Wisdom | https://github.com/wisdomodion04-stack |
-| 9 | Promisekings Edafe | https://github.com/Promisekings |
+| 9 | Promisekings Edafe | https://github.com/Techspirit1|
 | 10 | Chukwutem | https://github.com/Questor7|
 | 11 | Dennis | https://github.com/demek-dev |
 | 12 | Isawhe Elomena | https://github.com/Diana02-de|
