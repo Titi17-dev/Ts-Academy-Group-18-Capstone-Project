@@ -116,7 +116,48 @@ git push origin feat/your-branch-name
 - **Never push directly to main from your local machine**
 - After your PR is merged, checkout to main before starting new work - even for a fix
 
+## 🤝 Contributing
 
+### Git Commands (VS Code Terminal)
+
+**Check out your branch from main:**
+
+```bash
+git checkout main
+git pull origin main
+git checkout -b feat/your-branch-name
+```
+
+**Fetch latest from main and merge into your branch:**
+
+```bash
+git fetch origin
+git merge origin/main
+```
+
+**Stage, commit, and push:**
+
+```bash
+git add .
+git commit -m "feat: describe what you did"
+git push origin feat/your-branch-name
+```
+
+### Branch & Commit Naming
+
+| Type | Branch | Commit |
+|------|--------|--------|
+| New work | `feat/header` | `feat: add hero section` |
+| Bug fix | `fix/form-validation` | `fix: correct email validation` |
+
+### Pull Request Rules
+
+- Every push must have a PR created on GitHub
+- Tag the Team Lead as reviewer
+- Notify tagged reviewers in the group chat
+- **Only the Team Lead merges to main**
+- **Never push directly to main from your local machine**
+- After your PR is merged, checkout to main before starting new work
 
 ---
 ## 📖 Project Workflow
