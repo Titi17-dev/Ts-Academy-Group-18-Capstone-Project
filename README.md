@@ -9,7 +9,6 @@ A React web application built as a capstone project for the TS Academy Frontend 
 - [Team Members](#team-members)
 - [Components & Contributors](#components--contributors)
 - [Getting Started](#getting-started)
-- [Contributing](#contributing)
 - [Deployment](#deployment)
 - [Project Workflow](#-project-workflow)
 - [What We Learned](#-what-we-learned)
