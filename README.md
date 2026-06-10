@@ -42,7 +42,7 @@ This application recreates a provided mockup as a fully working React web app. T
 | 9 | Promisekings Edafe | https://github.com/Promisekings |
 | 10 | Chukwutem | https://github.com/Questor7|
 | 11 | Dennis | https://github.com/Dennis |
-| 2 | Isawhe Elomena | https://github.com/Diana02-de|
+| 12 | Isawhe Elomena | https://github.com/Diana02-de|
 ---
 
 ## Components & Contributors
