@@ -33,7 +33,7 @@ This application recreates a provided mockup as a fully working React web app. T
 |---|------|--------|
 | 1 | Emmanuel Odiong _(Team Lead)_ | https://github.com/Eminaro11 |
 | 2 | Adigun Titilayo  _(Assistant Team Lead)_ | https://github.com/Titi17-dev |
-| 3 | Uwakmfonabasi Enang | https://github.com/Uwakmfonabasi |
+| 3 | Uwakmfonabasi Enang | https://github.com/Mena-T |
 | 4 | Ariahu Chioma | https://github.com/Chioma |
 | 5 | Nyege Vincent | https://github.com/Saint-Vin |
 | 6 | Ozioma Chukwunanyorem | https://github.com/Ozioma |
