@@ -68,7 +68,7 @@ You must have the following installed:
 
 ---
 
-## 💡 Getting Started
+## Getting Started
 
 ```bash
 # 1. Clone the repository
